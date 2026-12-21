@@ -1,0 +1,5 @@
+E001 Alice 45 15
+E002 David 38 20
+E003 John 50 18
+E004 Sarah 40 22
+E005 Kevin 55 25
